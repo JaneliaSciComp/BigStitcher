@@ -106,7 +106,7 @@
 		<!-- NB: Deploy releases to the SciJava Maven repository. -->
 		<releaseProfiles>sign,deploy-to-scijava</releaseProfiles>
 
-		<multiview-reconstruction.version>10.0.1</multiview-reconstruction.version>
+		<multiview-reconstruction.version>10.0.4-SNAPSHOT</multiview-reconstruction.version>
 
 		<!-- Mirror multiview-reconstruction 9.0.11 (zarrv3) dependency overrides so the
 		     transitive n5/imglib2 versions match what MVR was compiled against.
@@ -120,14 +120,14 @@
 		<mpicbg.version>1.6.6</mpicbg.version>
 
 		<!-- N5 versions with Zarr v3 shard support (graduated from alpha) -->
-		<n5.version>4.0.1</n5.version>
-		<n5-aws-s3.version>5.0.1</n5-aws-s3.version>
+		<n5.version>4.0.4-alpha</n5.version>
+		<n5-aws-s3.version>5.1.1-alpha</n5-aws-s3.version>
 		<n5-blosc.version>2.0.0</n5-blosc.version>
-		<n5-google-cloud.version>6.0.0</n5-google-cloud.version>
-		<n5-hdf5.version>3.0.0</n5-hdf5.version>
-		<n5-imglib2.version>8.0.0</n5-imglib2.version>
-		<n5-universe.version>3.0.2</n5-universe.version>
-		<n5-zarr.version>2.0.1</n5-zarr.version>
+		<n5-google-cloud.version>6.0.2-alpha</n5-google-cloud.version>
+		<n5-hdf5.version>3.0.1-alpha</n5-hdf5.version>
+		<n5-imglib2.version>8.0.2-alpha</n5-imglib2.version>
+		<n5-universe.version>4.0.0-alpha-2</n5-universe.version>
+		<n5-zarr.version>2.0.4-alpha</n5-zarr.version>
 		<n5-zstandard.version>2.0.0</n5-zstandard.version>
 
 		<!-- JaCoCo 0.8.14+ required for Java 26 (class file major version 70) support -->
